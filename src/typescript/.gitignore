@@ -1,0 +1,4 @@
+node_modules/
+dist/
+.tsc5/
+.tsc5-out/

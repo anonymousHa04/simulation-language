@@ -1,0 +1,488 @@
+{
+"per_strategy": [
+{
+"final_equity": "94918.003708",
+"final_equity_bits": "40f72c600f2fab38",
+"losses": 90,
+"max_dd": "0.125417614",
+"max_dd_bits": "3fc00daf33643dbd",
+"s": 0,
+"trades": 256,
+"wins": 38
+},
+{
+"final_equity": "102995.053137",
+"final_equity_bits": "40f92530d9a5e9b2",
+"losses": 64,
+"max_dd": "0.098369515",
+"max_dd_bits": "3fb92ebe994310fe",
+"s": 1,
+"trades": 192,
+"wins": 32
+},
+{
+"final_equity": "101011.154621",
+"final_equity_bits": "40f8a9327953d895",
+"losses": 55,
+"max_dd": "0.119493345",
+"max_dd_bits": "3fbe971da88a5bbb",
+"s": 2,
+"trades": 168,
+"wins": 29
+},
+{
+"final_equity": "104754.877904",
+"final_equity_bits": "40f9932e0be527b6",
+"losses": 49,
+"max_dd": "0.111155380",
+"max_dd_bits": "3fbc74add31339dd",
+"s": 3,
+"trades": 150,
+"wins": 26
+},
+{
+"final_equity": "106021.414795",
+"final_equity_bits": "40f9e256a3005881",
+"losses": 39,
+"max_dd": "0.110754944",
+"max_dd_bits": "3fbc5a6f9cbf4f56",
+"s": 4,
+"trades": 126,
+"wins": 24
+},
+{
+"final_equity": "105185.251464",
+"final_equity_bits": "40f9ae1405ff3871",
+"losses": 39,
+"max_dd": "0.117708785",
+"max_dd_bits": "3fbe2229b48a7692",
+"s": 5,
+"trades": 120,
+"wins": 21
+},
+{
+"final_equity": "96986.362253",
+"final_equity_bits": "40f7ada5cbc94dd3",
+"losses": 72,
+"max_dd": "0.146270122",
+"max_dd_bits": "3fc2b8fab65ff7ad",
+"s": 6,
+"trades": 204,
+"wins": 30
+},
+{
+"final_equity": "99018.433010",
+"final_equity_bits": "40f82ca6ed9ba155",
+"losses": 59,
+"max_dd": "0.121072859",
+"max_dd_bits": "3fbefea182690c54",
+"s": 7,
+"trades": 166,
+"wins": 24
+},
+{
+"final_equity": "102467.274954",
+"final_equity_bits": "40f904346635ce0d",
+"losses": 43,
+"max_dd": "0.126570055",
+"max_dd_bits": "3fc0337292ae0446",
+"s": 8,
+"trades": 126,
+"wins": 20
+},
+{
+"final_equity": "111718.889280",
+"final_equity_bits": "40fb466e3a7dd1a9",
+"losses": 32,
+"max_dd": "0.105725944",
+"max_dd_bits": "3fbb10dafeda6913",
+"s": 9,
+"trades": 102,
+"wins": 19
+},
+{
+"final_equity": "115283.840491",
+"final_equity_bits": "40fc253d72a67d21",
+"losses": 25,
+"max_dd": "0.083982436",
+"max_dd_bits": "3fb57fdf79ffdba8",
+"s": 10,
+"trades": 84,
+"wins": 17
+},
+{
+"final_equity": "107808.974870",
+"final_equity_bits": "40fa520f99114bba",
+"losses": 28,
+"max_dd": "0.091794369",
+"max_dd_bits": "3fb77fd5f60dc75c",
+"s": 11,
+"trades": 82,
+"wins": 13
+},
+{
+"final_equity": "104511.525107",
+"final_equity_bits": "40f983f866d6cba7",
+"losses": 56,
+"max_dd": "0.129208177",
+"max_dd_bits": "3fc089e4be6fb016",
+"s": 12,
+"trades": 158,
+"wins": 23
+},
+{
+"final_equity": "116240.333309",
+"final_equity_bits": "40fc6105553b629c",
+"losses": 32,
+"max_dd": "0.096370904",
+"max_dd_bits": "3fb8abc3784c863e",
+"s": 13,
+"trades": 102,
+"wins": 19
+},
+{
+"final_equity": "112279.647180",
+"final_equity_bits": "40fb697a5ad9d2f5",
+"losses": 28,
+"max_dd": "0.084304414",
+"max_dd_bits": "3fb594f95d59a9d3",
+"s": 14,
+"trades": 90,
+"wins": 17
+},
+{
+"final_equity": "108681.778181",
+"final_equity_bits": "40fa889c736e6934",
+"losses": 25,
+"max_dd": "0.110983704",
+"max_dd_bits": "3fbc696d91e5e34b",
+"s": 15,
+"trades": 80,
+"wins": 15
+},
+{
+"final_equity": "108011.607603",
+"final_equity_bits": "40fa5eb9b8be59e2",
+"losses": 23,
+"max_dd": "0.116515953",
+"max_dd_bits": "3fbdd3fd514fd0ab",
+"s": 16,
+"trades": 76,
+"wins": 15
+},
+{
+"final_equity": "111609.079219",
+"final_equity_bits": "40fb3f91447b12b8",
+"losses": 18,
+"max_dd": "0.100225345",
+"max_dd_bits": "3fb9a85e425c9f14",
+"s": 17,
+"trades": 58,
+"wins": 11
+},
+{
+"final_equity": "107624.167075",
+"final_equity_bits": "40fa4682ac56ae08",
+"losses": 41,
+"max_dd": "0.108894508",
+"max_dd_bits": "3fbbe082acabd16d",
+"s": 18,
+"trades": 116,
+"wins": 17
+},
+{
+"final_equity": "108303.086833",
+"final_equity_bits": "40fa70f163ab1fc7",
+"losses": 31,
+"max_dd": "0.097488050",
+"max_dd_bits": "3fb8f4fa12c8c46c",
+"s": 19,
+"trades": 88,
+"wins": 13
+},
+{
+"final_equity": "110242.470876",
+"final_equity_bits": "40faea2788b52490",
+"losses": 21,
+"max_dd": "0.106193853",
+"max_dd_bits": "3fbb2f85359a5aef",
+"s": 20,
+"trades": 64,
+"wins": 11
+},
+{
+"final_equity": "107383.701368",
+"final_equity_bits": "40fa377b38cd9d28",
+"losses": 21,
+"max_dd": "0.122048734",
+"max_dd_bits": "3fbf3e95f7082bc4",
+"s": 21,
+"trades": 64,
+"wins": 11
+},
+{
+"final_equity": "105785.550083",
+"final_equity_bits": "40f9d398cd239413",
+"losses": 19,
+"max_dd": "0.124073017",
+"max_dd_bits": "3fbfc33fcf195fff",
+"s": 22,
+"trades": 60,
+"wins": 11
+},
+{
+"final_equity": "104980.373048",
+"final_equity_bits": "40f9a145f800c17f",
+"losses": 18,
+"max_dd": "0.114501106",
+"max_dd_bits": "3fbd4ff1c866a704",
+"s": 23,
+"trades": 58,
+"wins": 11
+},
+{
+"final_equity": "104421.134742",
+"final_equity_bits": "40f97e5227e72876",
+"losses": 40,
+"max_dd": "0.091444577",
+"max_dd_bits": "3fb768e96ae01574",
+"s": 24,
+"trades": 108,
+"wins": 14
+},
+{
+"final_equity": "102035.475660",
+"final_equity_bits": "40f8e9379c4d484d",
+"losses": 31,
+"max_dd": "0.121276926",
+"max_dd_bits": "3fbf0c012efe3163",
+"s": 25,
+"trades": 84,
+"wins": 11
+},
+{
+"final_equity": "104075.470366",
+"final_equity_bits": "40f968b7869ea30b",
+"losses": 23,
+"max_dd": "0.125105571",
+"max_dd_bits": "3fc00375988bb458",
+"s": 26,
+"trades": 66,
+"wins": 10
+},
+{
+"final_equity": "102963.417738",
+"final_equity_bits": "40f92336af0df4b2",
+"losses": 19,
+"max_dd": "0.128655620",
+"max_dd_bits": "3fc077c98fbc57e8",
+"s": 27,
+"trades": 60,
+"wins": 11
+},
+{
+"final_equity": "99172.211910",
+"final_equity_bits": "40f8364363fbfe7f",
+"losses": 19,
+"max_dd": "0.130982563",
+"max_dd_bits": "3fc0c409609cdafc",
+"s": 28,
+"trades": 58,
+"wins": 10
+},
+{
+"final_equity": "99565.277808",
+"final_equity_bits": "40f84ed471e65bec",
+"losses": 19,
+"max_dd": "0.123934359",
+"max_dd_bits": "3fbfba29811ac2e2",
+"s": 29,
+"trades": 54,
+"wins": 8
+},
+{
+"final_equity": "100093.495335",
+"final_equity_bits": "40f86fd7ece4851b",
+"losses": 42,
+"max_dd": "0.112164915",
+"max_dd_bits": "3fbcb6d702dd736b",
+"s": 30,
+"trades": 104,
+"wins": 10
+},
+{
+"final_equity": "102556.529924",
+"final_equity_bits": "40f909c87a912441",
+"losses": 30,
+"max_dd": "0.118390474",
+"max_dd_bits": "3fbe4ed68d64b054",
+"s": 31,
+"trades": 78,
+"wins": 9
+},
+{
+"final_equity": "103456.944664",
+"final_equity_bits": "40f9420f1d583ead",
+"losses": 23,
+"max_dd": "0.124239949",
+"max_dd_bits": "3fbfce307536bec1",
+"s": 32,
+"trades": 64,
+"wins": 9
+},
+{
+"final_equity": "105658.000000",
+"final_equity_bits": "40f9cba000006006",
+"losses": 16,
+"max_dd": "0.108273715",
+"max_dd_bits": "3fbbb7d37ed7a13f",
+"s": 33,
+"trades": 52,
+"wins": 10
+},
+{
+"final_equity": "109710.750383",
+"final_equity_bits": "40fac8ec0191e6f9",
+"losses": 13,
+"max_dd": "0.097819553",
+"max_dd_bits": "3fb90ab3c3aa1220",
+"s": 34,
+"trades": 42,
+"wins": 8
+},
+{
+"final_equity": "103778.592421",
+"final_equity_bits": "40f956297a8df1a9",
+"losses": 14,
+"max_dd": "0.110257215",
+"max_dd_bits": "3fbc39d11c4474f0",
+"s": 35,
+"trades": 44,
+"wins": 8
+},
+{
+"final_equity": "105686.967820",
+"final_equity_bits": "40f9cd6f7c30a0e3",
+"losses": 30,
+"max_dd": "0.091048098",
+"max_dd_bits": "3fb74eed9c2512f7",
+"s": 36,
+"trades": 80,
+"wins": 10
+},
+{
+"final_equity": "102926.359420",
+"final_equity_bits": "40f920e5c02faf62",
+"losses": 28,
+"max_dd": "0.096866899",
+"max_dd_bits": "3fb8cc44e505096c",
+"s": 37,
+"trades": 72,
+"wins": 8
+},
+{
+"final_equity": "105520.276160",
+"final_equity_bits": "40f9c3046b26c68f",
+"losses": 20,
+"max_dd": "0.098357740",
+"max_dd_bits": "3fb92df90bb5f0f8",
+"s": 38,
+"trades": 58,
+"wins": 9
+},
+{
+"final_equity": "108310.609084",
+"final_equity_bits": "40fa7169becf40e7",
+"losses": 15,
+"max_dd": "0.098762548",
+"max_dd_bits": "3fb948809a710b12",
+"s": 39,
+"trades": 46,
+"wins": 8
+},
+{
+"final_equity": "107325.511707",
+"final_equity_bits": "40fa33d82ff3b6f0",
+"losses": 14,
+"max_dd": "0.097568279",
+"max_dd_bits": "3fb8fa3c1783cf24",
+"s": 40,
+"trades": 42,
+"wins": 7
+},
+{
+"final_equity": "101196.097800",
+"final_equity_bits": "40f8b4c190963c89",
+"losses": 14,
+"max_dd": "0.115979556",
+"max_dd_bits": "3fbdb0d60ed859cd",
+"s": 41,
+"trades": 42,
+"wins": 7
+},
+{
+"final_equity": "103798.797977",
+"final_equity_bits": "40f9576cc4838321",
+"losses": 27,
+"max_dd": "0.094414921",
+"max_dd_bits": "3fb82b938543a849",
+"s": 42,
+"trades": 70,
+"wins": 8
+},
+{
+"final_equity": "103665.402243",
+"final_equity_bits": "40f94f166f969773",
+"losses": 24,
+"max_dd": "0.097164740",
+"max_dd_bits": "3fb8dfc9d4abaa80",
+"s": 43,
+"trades": 62,
+"wins": 7
+},
+{
+"final_equity": "107692.509626",
+"final_equity_bits": "40fa4ac8276d8b8f",
+"losses": 17,
+"max_dd": "0.084376876",
+"max_dd_bits": "3fb599b915122551",
+"s": 44,
+"trades": 50,
+"wins": 8
+},
+{
+"final_equity": "100974.716678",
+"final_equity_bits": "40f8a6eb77834256",
+"losses": 18,
+"max_dd": "0.102400351",
+"max_dd_bits": "3fba36e8ce072b63",
+"s": 45,
+"trades": 50,
+"wins": 7
+},
+{
+"final_equity": "103181.051228",
+"final_equity_bits": "40f930d0d1d4c568",
+"losses": 14,
+"max_dd": "0.102142087",
+"max_dd_bits": "3fba25fbdc60cbb2",
+"s": 46,
+"trades": 40,
+"wins": 6
+},
+{
+"final_equity": "101609.819270",
+"final_equity_bits": "40f8ce9d1bba6eb7",
+"losses": 11,
+"max_dd": "0.107808717",
+"max_dd_bits": "3fbb995a20a434c4",
+"s": 47,
+"trades": 34,
+"wins": 6
+}
+],
+"strategies_hash": 3482901216,
+"sum_equity": "5043198.270332",
+"sum_equity_bits": "41533cff914d1c96",
+"total_trades": 4250
+}

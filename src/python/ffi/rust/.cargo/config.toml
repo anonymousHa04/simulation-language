@@ -1,0 +1,3 @@
+[build]
+# target-cpu=native as in src/rust; dynamic_lookup because Python symbols come from the interpreter at load time.
+rustflags = ["-C", "target-cpu=native", "-C", "link-arg=-undefined", "-C", "link-arg=dynamic_lookup"]

@@ -1,0 +1,69 @@
+# System info (generated 2026-11-28T09:09:02Z by scripts/sysinfo.sh)
+
+## Host
+model:            Mac16,10
+hostname:         (redacted)
+
+## CPU
+brand:            Apple M4
+physical cores:   10
+logical cores:    10
+perf levels:      2
+perflevel0:       name=Performance physical=4 logical=4 l1d=131072 l2=16777216 cpus_per_l2=4
+perflevel1:       name=Efficiency physical=6 logical=6 l1d=65536 l2=4194304 cpus_per_l2=6
+cacheline:        128
+page size:        16384
+
+## Memory
+hw.memsize:       17179869184 bytes (16 GiB)
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                     4107.
+Pages active:                                 419249.
+Pages inactive:                               416873.
+Pages speculative:                              1798.
+Pages throttled:                                   0.
+swap:             total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+
+## Storage (diskutil info /)
+Device Node:               /dev/disk3s1s1
+Volume Name:               Macintosh HD
+File System Personality:   APFS
+Protocol:                  Apple Fabric
+SMART Status:              Verified
+Disk Size:                 245.1 GB (245107195904 Bytes) (exactly 478724992 512-Byte-Units)
+Container Total Space:     245.1 GB (245107195904 Bytes) (exactly 478724992 512-Byte-Units)
+Container Free Space:      22.7 GB (22739369984 Bytes) (exactly 44412832 512-Byte-Units)
+Solid State:               Yes
+
+## OS
+ProductName:		macOS
+ProductVersion:		26.6.2
+BuildVersion:		25G83
+kernel:           Darwin 25.6.0 Darwin Kernel Version 25.6.0: Fri Jul 31 19:11:03 PDT 2026; root:xnu-12377.161.14~5/RELEASE_ARM64_T8132 arm64
+boot time:        { sec = 1795856605, usec = 619720 } Sat Nov 28 14:33:25 2026
+
+## Limits
+ulimit -n (soft): 1048576   (hard): unlimited
+ulimit -u (soft): 2666   (hard): 4000
+ulimit -s:        8176
+kern.maxfiles:          122880
+kern.maxfilesperproc:   61440
+kern.maxproc:           4000
+kern.ipc.somaxconn:     128
+ephemeral port range:   49152-65535
+tcp msl (ms):           15000
+
+## Power
+Now drawing from 'AC Power'
+low power / power mode: lowpowermode=0 
+pmset: powernap             1
+pmset: disksleep            10
+pmset: sleep                1 (sleep prevented by powerd)
+pmset: displaysleep         0
+thermal:
+  Note: No thermal warning level has been recorded
+  Note: No performance warning level has been recorded
+  Note: No CPU power status has been recorded
+
+## Load at capture time
+14:39  up 6 mins, 1 user, load averages: 2.79 11.29 7.30

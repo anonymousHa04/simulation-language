@@ -1,0 +1,28 @@
+[package]
+name = "tlb"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+# Zero external dependencies.
+[dependencies]
+
+[lib]
+name = "tlb"
+path = "src/lib.rs"
+
+[[bin]]
+name = "v1bench"
+path = "src/bin/v1bench.rs"
+
+[[bin]]
+name = "backtest"
+path = "src/bin/backtest.rs"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+debug = false
+incremental = false

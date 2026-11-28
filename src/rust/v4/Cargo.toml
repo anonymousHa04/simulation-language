@@ -1,0 +1,39 @@
+[package]
+name = "tlb-v4"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+# V4 compute worker (simworker) + a small test/driver client (simclient).
+[dependencies]
+tlb = { path = ".." }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "time", "sync", "signal", "io-util"] }
+tokio-stream = { version = "0.1", features = ["net"] }
+tonic = "0.14"
+tonic-prost = "0.14"
+prost = "0.14"
+axum = { version = "0.8", default-features = false, features = ["http1", "tokio"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+async-nats = "0.53"
+bytes = "1"
+futures-util = { version = "0.3", default-features = false, features = ["std"] }
+memmap2 = "0.9"
+reqwest = { version = "0.13", default-features = false }
+
+[build-dependencies]
+tonic-prost-build = "0.14"
+
+[[bin]]
+name = "simworker"
+path = "src/bin/simworker.rs"
+
+[[bin]]
+name = "simclient"
+path = "src/bin/simclient.rs"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+debug = false

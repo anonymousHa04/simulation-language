@@ -1,0 +1,19 @@
+[package]
+name = "tlb_rust"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+# PyO3 extension over the §2.4 Rust kernel (src/rust, crate `tlb`). Build: ./build.sh
+[lib]
+name = "tlb_rust"
+crate-type = ["cdylib"]
+
+[dependencies]
+tlb = { path = "../../../rust" }
+pyo3 = { version = "0.30", features = ["extension-module"] }
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1

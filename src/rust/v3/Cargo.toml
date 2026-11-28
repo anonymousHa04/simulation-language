@@ -1,0 +1,42 @@
+[package]
+name = "tlb-v3"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+# V3 backend workloads. Kept in a separate crate so the V1/V2 crate (`..`) stays dependency-free.
+[dependencies]
+tlb = { path = ".." }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "time", "sync"] }
+axum = { version = "0.8", default-features = false, features = ["http1", "tokio", "query", "ws"] }
+futures-util = { version = "0.3", default-features = false, features = ["sink", "std"] }
+serde = { version = "1", features = ["derive"] }
+# float_roundtrip: correctly rounded float parsing (the default parser is not guaranteed exact).
+serde_json = { version = "1", features = ["float_roundtrip"] }
+tokio-postgres = "0.7"
+deadpool-postgres = "0.14"
+redis = { version = "1", default-features = false, features = ["tokio-comp", "aio"] }
+async-nats = "0.53"
+bytes = "1"
+
+[[bin]]
+name = "httpserver"
+path = "src/bin/httpserver.rs"
+
+[[bin]]
+name = "wsserver"
+path = "src/bin/wsserver.rs"
+
+[[bin]]
+name = "jsonbench"
+path = "src/bin/jsonbench.rs"
+
+[[bin]]
+name = "dbbench"
+path = "src/bin/dbbench.rs"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+debug = false

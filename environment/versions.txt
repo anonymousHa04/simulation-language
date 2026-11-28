@@ -1,0 +1,22 @@
+# Toolchain versions (generated 2026-11-28T09:09:02Z by scripts/sysinfo.sh)
+clang          Apple clang version 21.0.0 (clang-2100.1.1.101)
+clang++        Apple clang version 21.0.0 (clang-2100.1.1.101)
+xcode-sdk      26.5
+rustc          rustc 1.100.0 (0ef1bc386 2026-11-09) (Homebrew)
+cargo          cargo 1.100.0 (3acc79c0c 2026-11-05) (Homebrew)
+go             go version go1.25.5 darwin/arm64
+node           v24.11.1
+npm            11.6.2
+tsc            Version 7.0.2
+python3.15     Python 3.15.0 (main, Oct  9 2026, 11:16:41) [Clang 21.0.0 (clang-2100.3.34.2)]
+python3        Python 3.9.6
+numpy          not installed for python3.15
+uv             uv 0.12.5 (Homebrew 2026-08-14 aarch64-apple-darwin)
+hyperfine      hyperfine 2.0.0
+oha            oha 1.17.0
+postgres       postgres (PostgreSQL) 17.12 (Homebrew)
+redis          Redis server v=8.12.0 sha=00000000:1 malloc=libc bits=64 build=b992988d961ddde5
+nats-server    nats-server: v2.15.3
+protoc         libprotoc 36.2
+cmake          cmake version 4.4.5
+homebrew       Homebrew 7.0.16

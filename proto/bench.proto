@@ -1,0 +1,36 @@
+syntax = "proto3";
+package bench;
+option go_package = "tlb/benchpb";
+
+// A compute job: run strategies [strategy_start, strategy_start+strategy_count) of SPEC §2.3
+// on the dataset `dataset` (§2.1/§2.2) truncated to `bars` bars.
+// ship_data=false: the worker generates or caches the dataset itself (data by reference).
+// ship_data=true:  high/low/close/volume are sent inline and the worker MUST use them (data by value).
+message JobRequest {
+  uint64 job_id = 1;
+  uint32 strategy_start = 2;
+  uint32 strategy_count = 3;
+  uint32 bars = 4;
+  string dataset = 5;
+  bool ship_data = 6;
+  repeated double high = 7;
+  repeated double low = 8;
+  repeated double close = 9;
+  repeated uint32 volume = 10;
+}
+message StrategyResult {
+  uint32 s = 1; uint32 trades = 2; uint32 wins = 3; uint32 losses = 4;
+  double final_equity = 5; double max_dd = 6;
+}
+message JobResponse {
+  uint64 job_id = 1;
+  repeated StrategyResult results = 2;
+  uint64 compute_ns = 3;   // worker-side kernel time
+  uint64 decode_ns = 4;    // worker-side request decode time (incl. dataset materialization)
+}
+message EchoMsg { bytes payload = 1; }
+
+service SimWorker {
+  rpc Run(JobRequest) returns (JobResponse);
+  rpc Echo(EchoMsg) returns (EchoMsg);
+}

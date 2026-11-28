@@ -1,0 +1,19 @@
+# Optional alternative to scripts/services.sh: the same services (SPEC 5.4) in containers.
+# The published results used native Homebrew services. On macOS, Docker adds a VM network hop to every DB/queue round trip.
+# Ports can be overridden (PG_PORT, REDIS_PORT, NATS_PORT) to run next to the native services.
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: bench
+      POSTGRES_USER: ${USER}
+      POSTGRES_HOST_AUTH_METHOD: trust
+    ports: ["127.0.0.1:${PG_PORT:-5432}:5432"]
+  redis:
+    image: redis:8
+    ports: ["127.0.0.1:${REDIS_PORT:-6379}:6379"]
+  nats:
+    image: nats:2
+    command: ["-c", "/etc/nats/bench.conf"]
+    volumes: ["./scripts/nats.conf:/etc/nats/bench.conf:ro"]
+    ports: ["127.0.0.1:${NATS_PORT:-4222}:4222"]
